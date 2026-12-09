@@ -29,3 +29,15 @@ Thumbs.db
 # AL build output
 .alpackages/
 .alcache/
+
+# .NET build outputs
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Test results
+TestResults/
